@@ -19,7 +19,7 @@ def dice(sides:int): # Roll a dice with a given number of sides
     roll = random.randint(1, sides) 
     print (roll)
 allowed=[4, 6, 8, 10, 12, 20, 100]
-print ("Roll a 4, 6, 8, 10,12, 20, 100, or type 'quit' to exit the program.")
+print ("Roll a 4, 6, 8, 10, 12, 20, 100, or type 'quit' to exit the program.")
 while True:
     choice = input("Which dice do you want to roll? ")
     if choice.lower() == "quit":
